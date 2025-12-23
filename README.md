@@ -1,0 +1,1 @@
+This Project actually a real time e-commerce-app flow,used db as mongo and node with express js to understand the flow in better way.I also implemented cart functionality with real time transaction when any used placed an order
